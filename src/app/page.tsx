@@ -20,8 +20,8 @@ export default function Home() {
      
       <div className="flex">
       <div className="w-full inline-block mt-4  text-2xl text-center">
-        I&apos;m a full-stack developer that loves{" "}
-       building products and web apps that impact
+        I build web applications and tools for evaluating AI agents.{" "}
+        <a className="underline" href="https://sivadheeraj5356.github.io/portfolio/">View my current portfolio</a>
       </div>
       {/* <Paragraph className="max-w-xl mt-4">
       A Software Developer specializing in frontend and mobile app development.

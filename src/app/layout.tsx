@@ -95,7 +95,7 @@ export const metadata: Metadata = {
   },
   description:
     "Siva Dheeraj is a full-stack developer and founding engineer at Applied Work, building LLM systems, agent evaluations, GTM tooling and web products. Based in Surat, India.",
-  alternates: { canonical: "/" },
+  alternates: { canonical: "https://sivadheeraj5356.github.io/portfolio/" },
   openGraph: {
     type: "website",
     url: "https://sivadheeraj.vercel.app/",
