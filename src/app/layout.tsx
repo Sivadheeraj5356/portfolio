@@ -95,7 +95,7 @@ export const metadata: Metadata = {
   },
   description:
     "Siva Dheeraj is a full-stack developer and founding engineer at Applied Work, building LLM systems, agent evaluations, GTM tooling and web products. Based in Surat, India.",
-  alternates: { canonical: "https://sivadheeraj5356.github.io/portfolio/" },
+  alternates: { canonical: "https://sivadheeraj5356.github.io/about/" },
   openGraph: {
     type: "website",
     url: "https://sivadheeraj.vercel.app/",
@@ -119,7 +119,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <body
+        className={twMerge(
+          inter.className,
+          "flex antialiased h-screen overflow-hidden bg-gray-100"
+        )}
+      >
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -141,12 +147,6 @@ export default function RootLayout({
           }),
         }}
       />
-      <body
-        className={twMerge(
-          inter.className,
-          "flex antialiased h-screen overflow-hidden bg-gray-100"
-        )}
-      >
       <ThemeProvider attribute="class" themes={["light", "dark"]} defaultTheme="dark">
       <NextTopLoader    color="#0ea5e9" easing="ease-in-out" showSpinner={false} />
         <Sidebar />

@@ -9,6 +9,7 @@ const nextConfig = {
   },
   experimental: {
     mdxRs: false,
+    cpus: 1,
   },
 };
 
